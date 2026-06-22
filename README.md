@@ -75,6 +75,9 @@ Paper: [https://arxiv.org/abs/2405.01769](https://arxiv.org/abs/2405.01769)
 - **(Tab-CQA)** _Tab-CQA: A Tabular Conversational Question Answering Dataset on Financial Reports_ ```ACL 2023```
 [[Paper](https://aclanthology.org/2023.acl-industry.20/)][[Github](https://github.com/tjunlp-lab/Tab-CQA)]
 
+- **(MMESGBench)** _MMESGBench: Pioneering Multimodal Understanding and Complex Reasoning Benchmark for ESG Tasks_ ```ACM MM 2025```
+[[Paper](https://arxiv.org/abs/2507.18932)][[Github](https://github.com/Zhanglei1103/MMESGBench)]
+
 
 <h4 id="stock-movement-prediction">Text-Enhanced Stock Movement Prediction (SMP)</h4>
 
