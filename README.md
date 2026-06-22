@@ -269,6 +269,9 @@ Paper: [https://arxiv.org/abs/2405.01769](https://arxiv.org/abs/2405.01769)
 - **(Finben)** _FinBen: A Holistic Financial Benchmark for Large Language Models_ ```Arxiv 2024```
 [[Paper](https://arxiv.org/abs/2402.12659)]
 
+- **(ESGenius)** _ESGenius: Benchmarking LLMs on Environmental, Social, and Governance (ESG) and Sustainability Knowledge_ ```EMNLP 2025```
+[[Paper](https://aclanthology.org/2025.emnlp-main.739/)][[Github](https://github.com/ANGEL-NTU/ESGenius)][[Dataset](https://huggingface.co/datasets/cy0307/ESGenius)]
+
 - **(FBI)** _Are LLMs Rational Investors? A Study on Detecting and Reducing the Financial Bias in LLMs_ ```Arxiv 2024```
 [[Paper](https://arxiv.org/abs/2402.12713)]
 
